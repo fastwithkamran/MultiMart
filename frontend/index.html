@@ -31,6 +31,21 @@
       property="og:image"
       content="https://multi-mart-fastwithkamran.vercel.app/og_image.webp"
     />
+    <!-- preload hero images -->
+    <link
+      rel="preload"
+      as="image"
+      href="/mobile_hero_img.webp"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/hero_img.webp"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
   </head>
   <body>
     <div id="root"></div>

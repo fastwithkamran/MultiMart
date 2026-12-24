@@ -6,21 +6,15 @@ function Hero() {
     <div
       className={`relative min-h-[70vh] md:min-h-[80vh] w-full flex md:items-center`}
     >
-      {/* For desktop */}
-      <img
-        src="/hero_img.webp"
-        fetchPriority="high"
-        alt="Hero Image"
-        className="absolute inset-0 w-full h-full object-cover object-right hidden md:block"
-      />
-
-      {/* For mobile devices */}
-      <img
-        src="/mobile_hero_img.webp"
-        fetchPriority="high"
-        alt="Hero Image"
-        className="absolute inset-0 w-full h-full object-cover object-right md:hidden"
-      />
+      <picture>
+        <source media="(min-width: 768px)" srcSet="/hero_img.webp" />
+        <img
+          src="/mobile_hero_img.webp"
+          alt="Hero_Image"
+          fetchPriority="high"
+          className="absolute inset-0 w-full h-full object-cover object-right"
+        />
+      </picture>
       <div className="mt-10 md:mt-0 z-10 w-[90%] sm:w-[55%] text-left items-start p-3">
         <h1 className="text-[35px] leading-[1.2] md:text-[60px] text-slate-700 font-medium capitalize">
           Everything You Need, From Sellers You Trust.
