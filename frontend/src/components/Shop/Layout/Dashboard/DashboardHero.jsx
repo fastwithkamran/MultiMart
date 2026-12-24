@@ -106,7 +106,7 @@ const DashboardHero = () => {
                 fill="#00000085"
               />
               <div>
-                <h3 className="text-[18px] font-400 leading-5 text-black/70">
+                <h3 className="text-[18px] font-normal leading-5 text-black/70">
                   Account Balance
                 </h3>
                 <div className="mt-1 text-[12px] text-slate-500">
@@ -129,7 +129,7 @@ const DashboardHero = () => {
           <div className="flex h-full flex-col justify-between">
             <div className="flex items-start">
               <MdBorderClear size={30} className="mr-3 shrink-0" fill="#00000085" />
-              <h3 className="text-[18px] font-400 leading-5 text-black/70">
+              <h3 className="text-[18px] font-normal leading-5 text-black/70">
                 All Orders
               </h3>
             </div>
@@ -148,7 +148,7 @@ const DashboardHero = () => {
           <div className="flex h-full flex-col justify-between">
             <div className="flex items-start">
               <FiPackage size={30} className="mr-3 shrink-0" fill="#00000085" />
-              <h3 className="text-[18px] font-400 leading-5 text-black/70">
+              <h3 className="text-[18px] font-normal leading-5 text-black/70">
                 All Products
               </h3>
             </div>

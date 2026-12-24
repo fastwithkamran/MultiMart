@@ -15,7 +15,7 @@ function Categories() {
                   <h3 className="font-bold text-sm md:text-base">
                     {product.title}
                   </h3>
-                  <p className="text-sx md:text-sm">{product.Description}</p>
+                  <p className="text-xs md:text-sm">{product.Description}</p>
                 </div>
               </div>
             ))}
