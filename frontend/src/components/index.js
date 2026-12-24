@@ -6,7 +6,6 @@ import Categories from "./Landing/Hero/Categories.jsx";
 import BestDeals from "./Landing/BestDeals/BestDeals.jsx";
 import FeaturedProducts from "./Landing/Features/FeaturedProducts.jsx";
 import Events from "./Landing/Events/Events.jsx";
-import Sponsored from "./Landing/Sponsors/Sponsored.jsx";
 import Footer from "./Layout/Footer/Footer.jsx";
 import Checkout from "./Checkout/Checkout.jsx";
 import CheckoutSteps from "./Checkout/CheckoutSteps.jsx";
@@ -51,7 +50,6 @@ export {
   BestDeals,
   FeaturedProducts,
   Events,
-  Sponsored,
   Footer,
   Checkout,
   CheckoutSteps,

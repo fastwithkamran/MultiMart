@@ -6,7 +6,6 @@ import {
   BestDeals,
   Events,
   FeaturedProducts,
-  Sponsored,
   Footer,
 } from "../../components";
 
@@ -23,7 +22,6 @@ function HomePage() {
       <BestDeals />
       <Events />
       <FeaturedProducts />
-      <Sponsored />
       <Footer />
     </div>
   );
