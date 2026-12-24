@@ -15,15 +15,17 @@ function HomePage() {
   }, []);
 
   return (
-    <div>
+    <>
       <Header activePage={1} />
-      <Hero />
-      <Categories />
-      <BestDeals />
-      <Events />
-      <FeaturedProducts />
+      <main>
+        <Hero />
+        <Categories />
+        <BestDeals />
+        <Events />
+        <FeaturedProducts />
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 
