@@ -46,13 +46,13 @@ const ProductCard = ({ data }) => {
   };
 
   return (
-    <div className="w-full h-96 rounded-lg bg-white shadow-sm p-3 relative cursor-pointer">
+    <div className="w-full flex flex-col mt-auto rounded-lg bg-white shadow-sm p-3 relative cursor-pointer">
       <div className="flex justify-end"></div>
       <Link to={`/product/${data._id}`}>
         <img
           src={data?.images[0].url}
           alt="productImage"
-          className="w-[80%] mx-auto h-44 object-contain"
+          className="w-[80%] mx-auto h-44 object-contain aspect-4/3"
         />
       </Link>
       {/* shop name and title */}
