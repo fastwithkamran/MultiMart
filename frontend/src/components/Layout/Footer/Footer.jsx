@@ -146,7 +146,7 @@ function Footer() {
         </span>
 
         <div
-          className="order-2 md:order-3 flex gap-3 items-center"
+          className="order-2 md:order-3 flex gap-3"
           aria-label="payment cards"
         >
           <FaCcVisa size={32} title="Visa" />
