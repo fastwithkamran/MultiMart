@@ -10,6 +10,12 @@ import {
   AiFillYoutube,
   AiOutlineTwitter,
 } from "react-icons/ai";
+import {
+  FaCcVisa,
+  FaCcMastercard,
+  FaCcStripe,
+  FaCcPaypal,
+} from "react-icons/fa";
 
 function Footer() {
   return (
@@ -136,11 +142,12 @@ function Footer() {
         <span className="text-blue-300 font-semibold cursor-pointer">
           Terms | Privacy Policy
         </span>
-        <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsrpBiXAJiQBMZ9PGFfqzr1tpa4ofGwR9qGWqUDOD2WA&s=10"
-          alt="CardsImage"
-          className="h-15"
-        />
+        <div className="flex gap-3 items-center" aria-label="payment cards">
+          <FaCcVisa size={32} title="Visa" />
+          <FaCcMastercard size={32} title="MasterCard" />
+          <FaCcStripe size={32} title="Stripe" />
+          <FaCcPaypal size={32} title="Paypal" />
+        </div>
       </div>
     </div>
   );
