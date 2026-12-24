@@ -1,8 +1,4 @@
-import {
-  DashboardHeader,
-  DashboardSideBar,
-  ShopInbox,
-} from "../../components";
+import { DashboardHeader, DashboardSideBar, ShopInbox } from "../../components";
 
 function ShopInboxPage() {
   return (

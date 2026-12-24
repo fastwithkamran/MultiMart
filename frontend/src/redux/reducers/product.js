@@ -54,7 +54,7 @@ const productReducer = createReducer(initialState, (builder) => {
       state.success = false;
       state.error = action.payload;
     })
-    
+
     // get all products
     .addCase("getAllProductsRequest", (state) => {
       state.isLoading = true;
@@ -66,7 +66,7 @@ const productReducer = createReducer(initialState, (builder) => {
     .addCase("getAllProductsFailed", (state, action) => {
       state.isLoading = false;
       state.error = action.payload;
-    })
+    });
 });
 
 export const clearErrors = () => ({ type: "clearErrors" });

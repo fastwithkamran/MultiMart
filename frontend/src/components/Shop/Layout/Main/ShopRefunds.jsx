@@ -18,7 +18,13 @@ function ShopRefunds() {
   }, [dispatch, seller?._id]);
 
   const refundOrders =
-    orders && orders.filter((item) => item.status === "Processing refund" || item.status === "Refund approve" || item.status === "Refund reject");
+    orders &&
+    orders.filter(
+      (item) =>
+        item.status === "Processing refund" ||
+        item.status === "Refund approve" ||
+        item.status === "Refund reject",
+    );
 
   const column = [
     {

@@ -29,31 +29,31 @@ const OrderTrack = () => {
               Your Order Details are Processing!!
             </h1>
           )}
-         
+
           {data && data?.status === "Shipping" && (
             <h1 className="text-center text-20[px]">
               Your Order is On The Way!!
             </h1>
           )}
-          
+
           {data && data?.status === "Delivered" && (
             <h1 className="text-center text-20[px]">
               Your Order is At Your Home!!
             </h1>
           )}
-      
+
           {data && data?.status === "Processing refund" && (
             <h1 className="text-center text-20[px]">
               Your Order Details are Processing for Refund!!
             </h1>
           )}
-    
+
           {data && data?.status === "Refund approve" && (
             <h1 className="text-center text-20[px]">
               Order has been Refunded!!
             </h1>
           )}
-          
+
           {data && data?.status === "Refund reject" && (
             <h1 className="text-center text-20[px]">
               Order Refund Request has Rejected!!

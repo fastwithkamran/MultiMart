@@ -172,10 +172,9 @@ const Inbox = () => {
   useEffect(() => {
     const fetchConversations = async () => {
       await axios
-        .get(
-          `${server}/conversation/get-all-user-conversations/${user._id}`,
-          { withCredentials: true },
-        )
+        .get(`${server}/conversation/get-all-user-conversations/${user._id}`, {
+          withCredentials: true,
+        })
         .then((res) => {
           setConversations(res.data.conversations);
         })

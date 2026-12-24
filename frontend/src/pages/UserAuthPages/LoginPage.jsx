@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 function LoginPage() {
   const navigate = useNavigate();
-  const {isAuthenticated} = useSelector((state) => state.user);
+  const { isAuthenticated } = useSelector((state) => state.user);
   useEffect(() => {
     if (isAuthenticated === true) navigate("/");
   }, [isAuthenticated, navigate]);

@@ -1,8 +1,4 @@
-import {
-  DashboardHeader,
-  Footer,
-  ShopOrderDetails,
-} from "../../components";
+import { DashboardHeader, Footer, ShopOrderDetails } from "../../components";
 
 function ShopOrderDetailsPage() {
   return (

@@ -57,11 +57,7 @@ function Footer() {
             >
               <AiFillFacebook size={25} className="cursor-pointer" />
             </a>
-            <a
-              target="_blank"
-              href="https://x.com"
-              rel="noopener noreferrer"
-            >
+            <a target="_blank" href="https://x.com" rel="noopener noreferrer">
               <AiOutlineTwitter size={25} className="cursor-pointer" />
             </a>
             <a

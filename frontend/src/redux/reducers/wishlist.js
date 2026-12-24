@@ -15,7 +15,9 @@ const wishlistReducer = createReducer(initialState, (builder) => {
       if (isItemExist) {
         return {
           ...state,
-          wishlist: state.wishlist.map((i) => (i._id === isItemExist._id ? item : i)),
+          wishlist: state.wishlist.map((i) =>
+            i._id === isItemExist._id ? item : i,
+          ),
         };
       } else {
         return {
