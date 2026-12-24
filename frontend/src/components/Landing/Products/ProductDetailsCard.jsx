@@ -69,7 +69,9 @@ const ProductDetailsCard = ({ data, setOpen }) => {
         .then(() => {
           navigate(`/inbox`);
         })
-        .catch((error) => toast.error(error.response?.data?.message || error.message));
+        .catch((error) =>
+          toast.error(error.response?.data?.message || error.message),
+        );
     } else {
       toast.error("Please login to start a conversation!");
     }
@@ -133,7 +135,7 @@ const ProductDetailsCard = ({ data, setOpen }) => {
                     <AiOutlineMessage className="ml-1" />
                   </span>
                 </div>
-                <h5 className="text-red-500 text-sm mt-2">
+                <h5 className="text-accent text-sm mt-2">
                   ({data.sold_out}) Sold
                 </h5>
               </div>
@@ -174,7 +176,7 @@ const ProductDetailsCard = ({ data, setOpen }) => {
                       size={30}
                       className="cursor-pointer"
                       onClick={() => removeFromWishlistHandler(data)}
-                      color={click ? "red" : "#333"}
+                      color={click ? "var(--color-accent)" : "var(--color-ink)"}
                       title="Remove from wishlist"
                     />
                   ) : (
@@ -182,7 +184,7 @@ const ProductDetailsCard = ({ data, setOpen }) => {
                       size={30}
                       className="cursor-pointer"
                       onClick={() => addToWishlistHandler(data)}
-                      color={click ? "red" : "#333"}
+                      color={click ? "var(--color-accent)" : "var(--color-ink)"}
                       title="Add to wishlist"
                     />
                   )}

@@ -179,7 +179,7 @@ function ShopAllCoupons() {
                     <br />
                     <div>
                       <label className="pb-2">
-                        Name <span className="text-red-500">*</span>
+                        Name <span className="text-accent">*</span>
                       </label>
                       <input
                         className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -197,7 +197,7 @@ function ShopAllCoupons() {
                     <div>
                       <label className="pb-2">
                         Discount Percentage
-                        <span className="text-red-500">*</span>
+                        <span className="text-accent">*</span>
                       </label>
                       <input
                         className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"

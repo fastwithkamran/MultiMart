@@ -169,7 +169,9 @@ function ProductDetails({ data }) {
                         size={30}
                         className="cursor-pointer"
                         onClick={() => removeFromWishlistHandler(data)}
-                        color={click ? "red" : "#333"}
+                        color={
+                          click ? "var(--color-accent)" : "var(--color-ink)"
+                        }
                         title="Remove from wishlist"
                       />
                     ) : (
@@ -177,7 +179,9 @@ function ProductDetails({ data }) {
                         size={30}
                         className="cursor-pointer"
                         onClick={() => addToWishlistHandler(data)}
-                        color={click ? "red" : "#333"}
+                        color={
+                          click ? "var(--color-accent)" : "var(--color-ink)"
+                        }
                         title="Add to wishlist"
                       />
                     )}

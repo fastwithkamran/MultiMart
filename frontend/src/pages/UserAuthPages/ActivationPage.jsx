@@ -56,22 +56,22 @@ function ActivationPage() {
       {loading ? (
         <Loader />
       ) : !error ? (
-        <div className="flex flex-col w-full h-screen items-center justify-center text-2xl text-red-400">
+        <div className="flex flex-col w-full h-screen items-center justify-center text-2xl text-accent">
           <div
-            className={`${styles.button} text-white p-3 shadow-2xl shadow-red-400`}
+            className={`${styles.button} text-white p-3 shadow-2xl shadow-accent`}
             onClick={handleSubmit}
           >
             Click Here to Activate Account
           </div>
         </div>
       ) : (
-        <div className="flex flex-col w-full h-screen items-center justify-center text-2xl text-red-400 whitespace-pre-wrap">
+        <div className="flex flex-col w-full h-screen items-center justify-center text-2xl text-accent whitespace-pre-wrap">
           <p className="whitespace-pre-wrap p-3 text-center">
             Your Email Verification Code Has Expired. Try Login Again!
           </p>
           <Link to={"/login"}>
             <div
-              className={`${styles.button} text-white p-3 shadow-2xl shadow-red-500`}
+              className={`${styles.button} text-white p-3 shadow-2xl shadow-accent`}
             >
               Login
             </div>

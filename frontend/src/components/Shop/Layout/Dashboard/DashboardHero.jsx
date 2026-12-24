@@ -68,11 +68,7 @@ const DashboardHero = () => {
       align: "right",
       renderCell: (params) => {
         return (
-          <Button
-            to={`/order/${params.id}`}
-            component={Link}
-            variant="text"
-          >
+          <Button to={`/order/${params.id}`} component={Link} variant="text">
             <AiOutlineArrowRight size={20} />
           </Button>
         );
@@ -103,7 +99,7 @@ const DashboardHero = () => {
               <AiOutlineMoneyCollect
                 size={30}
                 className="mr-3 shrink-0"
-                fill="#00000085"
+                fill="var(--color-ink-muted)"
               />
               <div>
                 <h3 className="text-[18px] font-normal leading-5 text-black/70">
@@ -118,7 +114,10 @@ const DashboardHero = () => {
               <h5 className="pt-4 pl-9 text-[22px] font-medium">
                 ${availableBalance.toFixed(2)}
               </h5>
-              <Link to="/dashboard-withdraw-money" className="mt-4 inline-block pl-2 text-[#077f9c]">
+              <Link
+                to="/dashboard-withdraw-money"
+                className="mt-4 inline-block pl-2 text-info"
+              >
                 Withdraw Money
               </Link>
             </div>
@@ -128,7 +127,11 @@ const DashboardHero = () => {
         <div className="min-h-[20vh] rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex h-full flex-col justify-between">
             <div className="flex items-start">
-              <MdBorderClear size={30} className="mr-3 shrink-0" fill="#00000085" />
+              <MdBorderClear
+                size={30}
+                className="mr-3 shrink-0"
+                fill="var(--color-ink-muted)"
+              />
               <h3 className="text-[18px] font-normal leading-5 text-black/70">
                 All Orders
               </h3>
@@ -137,7 +140,10 @@ const DashboardHero = () => {
               <h5 className="pt-4 pl-9 text-[22px] font-medium">
                 {orders && orders.length}
               </h5>
-              <Link to="/dashboard-orders" className="mt-4 inline-block pl-2 text-[#077f9c]">
+              <Link
+                to="/dashboard-orders"
+                className="mt-4 inline-block pl-2 text-info"
+              >
                 View Orders
               </Link>
             </div>
@@ -147,7 +153,11 @@ const DashboardHero = () => {
         <div className="min-h-[20vh] rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex h-full flex-col justify-between">
             <div className="flex items-start">
-              <FiPackage size={30} className="mr-3 shrink-0" fill="#00000085" />
+              <FiPackage
+                size={30}
+                className="mr-3 shrink-0"
+                fill="var(--color-ink-muted)"
+              />
               <h3 className="text-[18px] font-normal leading-5 text-black/70">
                 All Products
               </h3>
@@ -156,7 +166,10 @@ const DashboardHero = () => {
               <h5 className="pt-4 pl-9 text-[22px] font-medium">
                 {products && products.length}
               </h5>
-              <Link to="/dashboard-products" className="mt-4 inline-block pl-2 text-[#077f9c]">
+              <Link
+                to="/dashboard-products"
+                className="mt-4 inline-block pl-2 text-info"
+              >
                 View Products
               </Link>
             </div>

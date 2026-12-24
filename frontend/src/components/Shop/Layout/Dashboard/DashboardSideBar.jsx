@@ -16,10 +16,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard"} className="w-full flex items-center">
           <RxDashboard
             size={30}
-            color={`${active === 1 ? "crimson" : "#555"}`}
+            color={`${active === 1 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 1 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 1 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Dashboard
           </h5>
@@ -30,10 +30,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard-orders"} className="w-full flex items-center">
           <FiShoppingBag
             size={30}
-            color={`${active === 2 ? "crimson" : "#555"}`}
+            color={`${active === 2 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 2 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 2 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             All Orders
           </h5>
@@ -42,9 +42,12 @@ function DashboardSideBar({ active }) {
 
       <div className="w-full items-center flex p-4">
         <Link to={"/dashboard-products"} className="w-full flex items-center">
-          <FiPackage size={30} color={`${active === 3 ? "crimson" : "#555"}`} />
+          <FiPackage
+            size={30}
+            color={`${active === 3 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
+          />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 3 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 3 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             All Products
           </h5>
@@ -58,10 +61,10 @@ function DashboardSideBar({ active }) {
         >
           <AiOutlineFolderAdd
             size={30}
-            color={`${active === 4 ? "crimson" : "#555"}`}
+            color={`${active === 4 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 4 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 4 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Create Product
           </h5>
@@ -72,10 +75,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard-events"} className="w-full flex items-center">
           <MdOutlineLocalOffer
             size={30}
-            color={`${active === 5 ? "crimson" : "#555"}`}
+            color={`${active === 5 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 5 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 5 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             All Events
           </h5>
@@ -89,10 +92,10 @@ function DashboardSideBar({ active }) {
         >
           <VscNewFile
             size={30}
-            color={`${active === 6 ? "crimson" : "#555"}`}
+            color={`${active === 6 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 6 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 6 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Create Event
           </h5>
@@ -106,10 +109,10 @@ function DashboardSideBar({ active }) {
         >
           <CiMoneyBill
             size={30}
-            color={`${active === 7 ? "crimson" : "#555"}`}
+            color={`${active === 7 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 7 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 7 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Withdraw Money
           </h5>
@@ -120,10 +123,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard-inbox"} className="w-full flex items-center">
           <BiMessageSquareDetail
             size={30}
-            color={`${active === 8 ? "crimson" : "#555"}`}
+            color={`${active === 8 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 8 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 8 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Shop Inbox
           </h5>
@@ -134,10 +137,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard-coupons"} className="w-full flex items-center">
           <AiOutlineGif
             size={30}
-            color={`${active === 9 ? "crimson" : "#555"}`}
+            color={`${active === 9 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 9 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 9 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Discount Codes
           </h5>
@@ -148,10 +151,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/dashboard-refunds"} className="w-full flex items-center">
           <HiOutlineReceiptRefund
             size={30}
-            color={`${active === 10 ? "crimson" : "#555"}`}
+            color={`${active === 10 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 10 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 10 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Refunds
           </h5>
@@ -162,10 +165,10 @@ function DashboardSideBar({ active }) {
         <Link to={"/settings"} className="w-full flex items-center">
           <CiSettings
             size={30}
-            color={`${active === 11 ? "crimson" : "#555"}`}
+            color={`${active === 11 ? "var(--color-accent)" : "var(--color-ink-muted)"}`}
           />
           <h5
-            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 11 ? "text-[crimson]" : "text-[#555]"}`}
+            className={`hidden md:block pl-2 text-[18px] font-medium ${active === 11 ? "text-[var(--color-accent)]" : "text-ink-muted"}`}
           >
             Settings
           </h5>

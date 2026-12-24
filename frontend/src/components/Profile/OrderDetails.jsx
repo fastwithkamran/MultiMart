@@ -49,7 +49,9 @@ const OrderDetails = () => {
         setOpen(false);
         dispatch(getAllUserOrders(user._id));
       })
-      .catch((error) => toast.error(error.response?.data?.message || error.message));
+      .catch((error) =>
+        toast.error(error.response?.data?.message || error.message),
+      );
   };
 
   const refundHandler = async (e) => {
@@ -63,7 +65,9 @@ const OrderDetails = () => {
         toast.success("Refund Request is in Process");
         dispatch(getAllUserOrders(user._id));
       })
-      .catch((error) => toast.error(error.response?.data?.message || error.message));
+      .catch((error) =>
+        toast.error(error.response?.data?.message || error.message),
+      );
   };
 
   const handleMessageSubmit = async (e, item) => {
@@ -83,7 +87,9 @@ const OrderDetails = () => {
         .then(() => {
           navigate(`/inbox`);
         })
-        .catch((error) => toast.error(error.response?.data?.message || error.message));
+        .catch((error) =>
+          toast.error(error.response?.data?.message || error.message),
+        );
     } else {
       toast.error("Please login to start a conversation!");
     }
@@ -97,7 +103,7 @@ const OrderDetails = () => {
         <div className="py-4 p-3 min-h-screen w-full">
           <div className="w-full flex items-center justify-between">
             <div className="flex items-center">
-              <BsFillBagFill size={30} color="crimson" />
+              <BsFillBagFill size={30} color="var(--color-accent)" />
               <h1 className="pl-2 text-[25px]">Order Details</h1>
             </div>
           </div>
@@ -209,7 +215,7 @@ const OrderDetails = () => {
                 </div>
 
                 <h5 className="md:pl-3 text-[20px] mt-4 font-semibold">
-                  Give a Rating<span className="text-red-500">*</span>
+                  Give a Rating<span className="text-accent">*</span>
                 </h5>
                 <div className="flex w-full md:ml-2 pt-1">
                   {[1, 2, 3, 4, 5].map((i) =>

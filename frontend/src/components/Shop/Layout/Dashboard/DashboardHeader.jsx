@@ -21,31 +21,35 @@ const DashboardHeader = () => {
         <div className="flex items-center mr-4">
           <Link to={"/dashboard-coupons"} className="hidden md:block">
             <AiOutlineGift
-              color="#555"
+              color="var(--color-ink-muted)"
               size={30}
               className="mx-5 cursor-pointer"
             />
           </Link>
           <Link to={"/dashboard-events"} className="hidden md:block">
             <MdOutlineLocalOffer
-              color="#555"
+              color="var(--color-ink-muted)"
               size={30}
               className="mx-5 cursor-pointer"
             />
           </Link>
           <Link to={"/dashboard-products"} className="hidden md:block">
             <FiShoppingBag
-              color="#555"
+              color="var(--color-ink-muted)"
               size={30}
               className="mx-5 cursor-pointer"
             />
           </Link>
           <Link to={"/dashboard-orders"} className="hidden md:block">
-            <FiPackage color="#555" size={30} className="mx-5 cursor-pointer" />
+            <FiPackage
+              color="var(--color-ink-muted)"
+              size={30}
+              className="mx-5 cursor-pointer"
+            />
           </Link>
           <Link to={"/dashboard-messages"} className="hidden md:block">
             <BiMessageSquareDetail
-              color="#555"
+              color="var(--color-ink-muted)"
               size={30}
               className="mx-5 cursor-pointer"
             />

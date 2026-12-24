@@ -31,9 +31,9 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(1)}
       >
-        <RxPerson size={20} color={active === 1 ? "red" : ""} />
+        <RxPerson size={20} color={active === 1 ? "var(--color-accent)" : ""} />
         <span
-          className={`pl-3 ${active === 1 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 1 ? "text-accent" : ""} hidden md:block`}
         >
           Profile
         </span>
@@ -43,9 +43,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(2)}
       >
-        <HiOutlineShoppingBag size={20} color={active === 2 ? "red" : ""} />
+        <HiOutlineShoppingBag
+          size={20}
+          color={active === 2 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 2 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 2 ? "text-accent" : ""} hidden md:block`}
         >
           Orders
         </span>
@@ -55,9 +58,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(3)}
       >
-        <HiOutlineReceiptRefund size={20} color={active === 3 ? "red" : ""} />
+        <HiOutlineReceiptRefund
+          size={20}
+          color={active === 3 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 3 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 3 ? "text-accent" : ""} hidden md:block`}
         >
           Refunds
         </span>
@@ -67,9 +73,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(4) || navigate("/inbox")}
       >
-        <AiOutlineMessage size={20} color={active === 4 ? "red" : ""} />
+        <AiOutlineMessage
+          size={20}
+          color={active === 4 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 4 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 4 ? "text-accent" : ""} hidden md:block`}
         >
           Inbox
         </span>
@@ -79,9 +88,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(5)}
       >
-        <MdOutlineTrackChanges size={20} color={active === 5 ? "red" : ""} />
+        <MdOutlineTrackChanges
+          size={20}
+          color={active === 5 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 5 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 5 ? "text-accent" : ""} hidden md:block`}
         >
           Track Order
         </span>
@@ -91,9 +103,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(6)}
       >
-        <RiLockPasswordLine size={20} color={active === 6 ? "red" : ""} />
+        <RiLockPasswordLine
+          size={20}
+          color={active === 6 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 6 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 6 ? "text-accent" : ""} hidden md:block`}
         >
           Change Password
         </span>
@@ -103,9 +118,12 @@ function ProfileSidebar({ active, setActive }) {
         className="flex items-center cursor-pointer w-full mb-8"
         onClick={() => setActive(7)}
       >
-        <TbAddressBook size={20} color={active === 7 ? "red" : ""} />
+        <TbAddressBook
+          size={20}
+          color={active === 7 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 7 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 7 ? "text-accent" : ""} hidden md:block`}
         >
           Address
         </span>
@@ -118,9 +136,12 @@ function ProfileSidebar({ active, setActive }) {
           handleLogout();
         }}
       >
-        <AiOutlineLogin size={20} color={active === 8 ? "red" : ""} />
+        <AiOutlineLogin
+          size={20}
+          color={active === 8 ? "var(--color-accent)" : ""}
+        />
         <span
-          className={`pl-3 ${active === 8 ? "text-red-500" : ""} hidden md:block`}
+          className={`pl-3 ${active === 8 ? "text-accent" : ""} hidden md:block`}
         >
           Log Out
         </span>

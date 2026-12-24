@@ -26,7 +26,7 @@ function ShopProfileData({ isOwner }) {
         <div className="w-full flex">
           <div className="flex items-center" onClick={() => setActive(1)}>
             <h5
-              className={`font-medium text-[15px] sm:text-[20px] ${active === 1 ? "text-red-500" : "text-[#333]"} cursor-pointer pr-5`}
+              className={`font-medium text-[15px] sm:text-[20px] ${active === 1 ? "text-accent" : "text-ink"} cursor-pointer pr-5`}
             >
               Shop Products
             </h5>
@@ -34,7 +34,7 @@ function ShopProfileData({ isOwner }) {
 
           <div className="flex items-center" onClick={() => setActive(2)}>
             <h5
-              className={`font-medium text-[15px] sm:text-[20px] ${active === 2 ? "text-red-500" : "text-[#333]"} cursor-pointer pr-5`}
+              className={`font-medium text-[15px] sm:text-[20px] ${active === 2 ? "text-accent" : "text-ink"} cursor-pointer pr-5`}
             >
               Running Events
             </h5>
@@ -42,7 +42,7 @@ function ShopProfileData({ isOwner }) {
 
           <div className="flex items-center" onClick={() => setActive(3)}>
             <h5
-              className={`font-medium text-[15px] sm:text-[20px] ${active === 3 ? "text-red-500" : "text-[#333]"} cursor-pointer pr-5`}
+              className={`font-medium text-[15px] sm:text-[20px] ${active === 3 ? "text-accent" : "text-ink"} cursor-pointer pr-5`}
             >
               Shop Reviews
             </h5>
@@ -95,13 +95,15 @@ function ShopProfileData({ isOwner }) {
                 <h1 className="font-medium">{item?.user?.name}</h1>
                 <Ratings rating={item?.ratings} />
                 <h3 className="font-400">{item?.comment}</h3>
-                <h3 className="font-400">{item?.createdAt.slice(0, 10) || "2 days ago"}</h3>
+                <h3 className="font-400">
+                  {item?.createdAt.slice(0, 10) || "2 days ago"}
+                </h3>
               </div>
             </div>
           ))}
 
       {products && products.length === 0 && (
-        <div className="text-center mt-10 text-2xl text-red-900">
+        <div className="text-center mt-10 text-2xl text-accent">
           No Products for this Shop!!
         </div>
       )}

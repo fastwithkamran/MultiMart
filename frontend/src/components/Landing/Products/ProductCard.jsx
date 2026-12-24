@@ -96,7 +96,7 @@ const ProductCard = ({ data }) => {
           size={22}
           className="cursor-pointer absolute right-2 top-5"
           onClick={() => removeFromWishlistHandler(data)}
-          color={click ? "red" : "#333"}
+          color={click ? "var(--color-accent)" : "var(--color-ink)"}
           title="Remove from wishlist"
         />
       ) : (
@@ -104,7 +104,7 @@ const ProductCard = ({ data }) => {
           size={22}
           className="cursor-pointer absolute right-2 top-5"
           onClick={() => addToWishlistHandler(data)}
-          color={click ? "red" : "#333"}
+          color={click ? "var(--color-accent)" : "var(--color-ink)"}
           title="Add to wishlist"
         />
       )}
@@ -113,7 +113,7 @@ const ProductCard = ({ data }) => {
         size={22}
         className="cursor-pointer absolute right-2 top-13"
         onClick={() => setOpen(!open)}
-        color={"#333"}
+        color={"var(--color-ink)"}
         title="Quick view"
       />
 
@@ -121,7 +121,7 @@ const ProductCard = ({ data }) => {
         size={22}
         className="cursor-pointer absolute right-2 top-22"
         onClick={() => addToCardHandler(data._id)}
-        color={"#444"}
+        color={"var(--color-ink-secondary)"}
         title="Add to cart"
       />
 

@@ -204,11 +204,11 @@ const PaymentInfo = ({
       <div>
         <div className="flex w-full pb-5 border-b mb-2">
           <div
-            className="w-6 h-6 rounded-full bg-transparent border-2 border-[#1d1a1ab4] relative flex items-center justify-center"
+            className="w-6 h-6 rounded-full bg-transparent border-2 border-ink relative flex items-center justify-center"
             onClick={() => setSelect(1)}
           >
             {select === 1 && (
-              <div className="w-3 h-3 bg-[#1d1a1acb] rounded-full"></div>
+              <div className="w-3 h-3 bg-ink rounded-full"></div>
             )}
           </div>
           <h4 className="text-[18px] pl-2 font-medium text-black">
@@ -240,10 +240,10 @@ const PaymentInfo = ({
                         base: {
                           fontSize: "19px",
                           lineHeight: 1.5,
-                          color: "#444",
+                          color: "#334155 ",
                         },
                         invalid: {
-                          color: "#9e2146",
+                          color: "#dc2626",
                         },
                       },
                     }}
@@ -261,13 +261,13 @@ const PaymentInfo = ({
                         base: {
                           fontSize: "19px",
                           lineHeight: 1.5,
-                          color: "#444",
+                          color: "#334155 ",
                         },
                         empty: {
-                          color: "#3a120a",
+                          color: "#0f172a",
                           backgroundColor: "transparent",
                           "::placeholder": {
-                            color: "#444",
+                            color: "#334155 ",
                           },
                         },
                       },
@@ -283,13 +283,13 @@ const PaymentInfo = ({
                         base: {
                           fontSize: "19px",
                           lineHeight: 1.5,
-                          color: "#444",
+                          color: "#334155 ",
                         },
                         empty: {
-                          color: "#3a120a",
+                          color: "#0f172a",
                           backgroundColor: "transparent",
                           "::placeholder": {
-                            color: "#444",
+                            color: "#334155 ",
                           },
                         },
                       },
@@ -301,7 +301,7 @@ const PaymentInfo = ({
               <input
                 type="submit"
                 value={"Submit"}
-                className={`${styles.button} bg-[#f63b60]! text-white h-8 rounded-sm cursor-pointer text-[18px] font-medium p-3`}
+                className={`${styles.button} bg-accent! text-white h-8 rounded-sm cursor-pointer text-[18px] font-medium p-3`}
               />
             </form>
           </div>
@@ -312,11 +312,11 @@ const PaymentInfo = ({
       <div>
         <div className="flex w-full pb-5 border-b mb-2 mt-4">
           <div
-            className="w-6 h-6 rounded-full bg-transparent border-2 border-[#1d1a1ab4] relative flex items-center justify-center"
+            className="w-6 h-6 rounded-full bg-transparent border-2 border-ink relative flex items-center justify-center"
             onClick={() => setSelect(2)}
           >
             {select === 2 && (
-              <div className="w-3 h-3 bg-[#1d1a1acb] rounded-full"></div>
+              <div className="w-3 h-3 bg-ink rounded-full"></div>
             )}
           </div>
           <h4 className="text-[18px] pl-2 font-medium text-black">
@@ -327,7 +327,7 @@ const PaymentInfo = ({
         {select === 2 && (
           <div className="w-full flex border-b">
             <div
-              className={`${styles.button} bg-red-500! p-4 text-white h-8! rounded-sm! cursor-pointer text-[18px] font-semibold`}
+              className={`${styles.button} bg-accent! p-4 text-white h-8! rounded-sm! cursor-pointer text-[18px] font-semibold`}
               onClick={() => setOpen(true)}
             >
               Pay Now
@@ -365,11 +365,11 @@ const PaymentInfo = ({
       <div>
         <div className="flex w-full pb-5 border-b mb-2 mt-4">
           <div
-            className="w-6 h-6 rounded-full bg-transparent border-2 border-[#1d1a1ab4] relative flex items-center justify-center"
+            className="w-6 h-6 rounded-full bg-transparent border-2 border-ink relative flex items-center justify-center"
             onClick={() => setSelect(3)}
           >
             {select === 3 && (
-              <div className="w-3 h-3 bg-[#1d1a1acb] rounded-full"></div>
+              <div className="w-3 h-3 bg-ink rounded-full"></div>
             )}
           </div>
           <h4 className="text-[18px] pl-2 font-medium text-black">
@@ -383,7 +383,7 @@ const PaymentInfo = ({
               <input
                 type="submit"
                 value={"Confirm"}
-                className={`${styles.button} p-3 bg-[#f63b60]! text-white h-8 rounded-sm! cursor-pointer text-[18px] font-medium`}
+                className={`${styles.button} p-3 bg-accent! text-white h-8 rounded-sm! cursor-pointer text-[18px] font-medium`}
               />
             </form>
           </div>

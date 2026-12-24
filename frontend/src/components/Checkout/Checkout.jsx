@@ -360,12 +360,12 @@ const CartData = ({
   return (
     <div className="w-full bg-white rounded-md p-5 pb-8">
       <div className="flex justify-between">
-        <h3 className="text-[16px] font-medium text-[#000000a4]">SubTotal:</h3>
+        <h3 className="text-[16px] font-medium text-ink-muted">SubTotal:</h3>
         <h5 className="text-[18px] font-medium">${subTotalPrice.toFixed(2)}</h5>
       </div>
 
       <div className="flex justify-between">
-        <h3 className="text-[16px] font-medium text-[#000000a4]">
+        <h3 className="text-[16px] font-medium text-ink-muted">
           Shipping Fees:
         </h3>
         <h5 className="text-[18px] font-medium">
@@ -374,14 +374,14 @@ const CartData = ({
       </div>
 
       <div className="flex justify-between border-b pb-3">
-        <h3 className="text-[16px] font-medium text-[#000000a4]">Discount:</h3>
+        <h3 className="text-[16px] font-medium text-ink-muted">Discount:</h3>
         <h5 className="text-[18px] font-medium">
           {discountReduction ? "$" + discountReduction.toFixed(2) : "-"}
         </h5>
       </div>
 
       <div className="mt-2 flex justify-between border-b pb-3 mb-5">
-        <h3 className="text-[16px] font-medium text-[#000000a4]">Amount:</h3>
+        <h3 className="text-[16px] font-medium text-ink-muted">Amount:</h3>
         <h5 className="text-[18px] font-medium text-end">
           ${totalPrice.toFixed(2)}
         </h5>
@@ -400,7 +400,7 @@ const CartData = ({
           type="submit"
           required
           value="Apply Code"
-          className="w-full h-8 border border-[#f63b60] text-center text-[#f63b60] rounded-[3px] mt-4 cursor-pointer"
+          className="w-full h-8 border border-accent text-center text-accent rounded-[3px] mt-4 cursor-pointer"
         />
       </form>
     </div>

@@ -67,7 +67,7 @@ function EventCard({ active, data }) {
         </div>
       ) : (
         <div className="flex justify-center mt-10">
-          <div className="text-center text-4xl text-red-500">
+          <div className="text-center text-4xl text-accent">
             No Ongoing Events
           </div>
         </div>

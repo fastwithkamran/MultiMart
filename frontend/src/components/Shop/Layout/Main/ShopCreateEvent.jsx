@@ -115,7 +115,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Name <span className="text-red-500">*</span>
+                Name <span className="text-accent">*</span>
               </label>
               <input
                 className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -131,7 +131,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Description <span className="text-red-500">*</span>
+                Description <span className="text-accent">*</span>
               </label>
               <textarea
                 cols="30"
@@ -149,7 +149,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Category <span className="text-red-500">*</span>
+                Category <span className="text-accent">*</span>
               </label>
               <select
                 className="w-full mt-2 border h-8 rounded-sm"
@@ -198,7 +198,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Price (with Discount) <span className="text-red-500">*</span>
+                Price (with Discount) <span className="text-accent">*</span>
               </label>
               <input
                 className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -214,7 +214,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Product Stock <span className="text-red-500">*</span>
+                Product Stock <span className="text-accent">*</span>
               </label>
               <input
                 className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -230,7 +230,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Event Commence Date <span className="text-red-500">*</span>
+                Event Commence Date <span className="text-accent">*</span>
               </label>
               <input
                 className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -248,7 +248,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Event End Date <span className="text-red-500">*</span>
+                Event End Date <span className="text-accent">*</span>
               </label>
               <input
                 className="bg-slate-200 appearance-none mt-2 block w-full h-7 border border-gray-300 rounded-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 sm:text-sm px-3"
@@ -266,7 +266,7 @@ const ShopCreateEvent = () => {
             <br />
             <div>
               <label className="pb-2">
-                Upload Images <span className="text-red-500">*</span>
+                Upload Images <span className="text-accent">*</span>
               </label>
               <input
                 className="hidden"
@@ -280,7 +280,7 @@ const ShopCreateEvent = () => {
                   <AiOutlinePlusCircle
                     size={30}
                     className="mt-3"
-                    color="#555"
+                    color="var(--color-accent)"
                   />
                 </label>
                 {images &&

@@ -86,12 +86,12 @@ const ShopOrderDetails = () => {
         <div className="py-4 p-3 min-h-screen w-full">
           <div className="w-full flex items-center justify-between">
             <div className="flex items-center">
-              <BsFillBagFill size={30} color="crimson" />
+              <BsFillBagFill size={30} color="var(--color-accent)" />
               <h1 className="pl-2 text-[25px]">Order Details</h1>
             </div>
             <Link to={"/dashboard-orders"}>
               <div
-                className={`${styles.button} p-4 bg-[#fce1e6]! rounded-sm! text-[#e94560] font-semibold h-8 text-[18px]`}
+                className={`${styles.button} p-4 bg-accent-soft! rounded-sm! text-accent font-semibold h-8 text-[18px]`}
               >
                 Order List
               </div>
@@ -209,7 +209,7 @@ const ShopOrderDetails = () => {
           )}
 
           <div
-            className={`${styles.button} w-48 text-center p-4 bg-[#fce1e6]! rounded-sm! text-[#e94560] font-semibold h-8 text-[18px]`}
+            className={`${styles.button} w-48 text-center p-4 bg-accent-soft! rounded-sm! text-accent font-semibold h-8 text-[18px]`}
             onClick={
               data?.status !== "Processing refund"
                 ? orderUpdateHandler

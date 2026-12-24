@@ -10,23 +10,23 @@ function CheckoutSteps({ active }) {
             <span className={`${styles.cart_button_text}`}>Shipping</span>
           </div>
           <div
-            className={`${active > 1 ? "w-5 md:w-20 h-1.5 bg-[#f63b60]!" : "w-5 md:w-20 h-1.5 bg-[#FDE1E6]!"}`}
+            className={`${active > 1 ? "w-5 md:w-20 h-1.5 bg-accent!" : "w-5 md:w-20 h-1.5 bg-accent-soft!"}`}
           />
         </div>
 
         {/* Step 2 */}
         <div className={`${styles.normalFlex}`}>
           <div
-            className={`${active > 1 ? `${styles.cart_button}` : `${styles.cart_button} bg-[#FDE1E5]!`}`}
+            className={`${active > 1 ? `${styles.cart_button}` : `${styles.cart_button} bg-accent-soft!`}`}
           >
             <span
-              className={`${active > 1 ? `${styles.cart_button_text}` : `${styles.cart_button_text} text-[#f63b60]!`}`}
+              className={`${active > 1 ? `${styles.cart_button_text}` : `${styles.cart_button_text} text-accent!`}`}
             >
               Payment
             </span>
           </div>
           <div
-            className={`${active > 2 ? "w-5 md:w-20 h-1.5 bg-[#f63b60]!" : "w-5 md:w-20  h-1.5 bg-[#FDE1E6]!"}`}
+            className={`${active > 2 ? "w-5 md:w-20 h-1.5 bg-accent!" : "w-5 md:w-20  h-1.5 bg-accent-soft!"}`}
           />
         </div>
 
@@ -36,11 +36,11 @@ function CheckoutSteps({ active }) {
             className={`${
               active > 2
                 ? `${styles.cart_button}`
-                : `${styles.cart_button} bg-[#FDE1E6]!`
+                : `${styles.cart_button} bg-accent-soft!`
             }`}
           >
             <span
-              className={`${active > 2 ? `${styles.cart_button_text}` : `${styles.cart_button_text} text-[#f63b60]!`}`}
+              className={`${active > 2 ? `${styles.cart_button_text}` : `${styles.cart_button_text} text-accent!`}`}
             >
               Success
             </span>

@@ -31,7 +31,10 @@ function CountDown({ data }) {
     if (!timeLeft[interval]) return null;
 
     return (
-      <span key={interval} className="text-base sm:text-[25px] text-blue-400 mr-3">
+      <span
+        key={interval}
+        className="text-base sm:text-[25px] text-blue-400 mr-3"
+      >
         {timeLeft[interval]} {interval}
       </span>
     );
@@ -42,7 +45,7 @@ function CountDown({ data }) {
       {timerComponents.length ? (
         timerComponents
       ) : (
-        <span className="text-red-500 text-[25px]">Times's up</span>
+        <span className="text-accent text-[25px]">Times's up</span>
       )}
     </div>
   );

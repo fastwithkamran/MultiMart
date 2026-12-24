@@ -75,7 +75,7 @@ const Cart = ({ setOpenCart }) => {
               <div className="px-5 mb-3">
                 {/* checkout button */}
                 <Link to={"/checkout"}>
-                  <div className="h-9 flex items-center justify-center w-full bg-red-500 rounded-[5px] mt-3">
+                  <div className="h-9 flex items-center justify-center w-full bg-accent rounded-[5px] mt-3">
                     <h1 className="text-white font-medium text-sm text-center">
                       Checkout Now (USD${totalPrice})
                     </h1>
@@ -116,7 +116,7 @@ const CartSingle = ({ data, quantityChangeHandler, removeFromCartHandler }) => {
         <div className="w-full flex items-center">
           <div>
             <div
-              className={`${styles.normalFlex} justify-center bg-orange-600 border border-[#e4434373] rounded-full w-6 h-6`}
+              className={`${styles.normalFlex} justify-center bg-orange-600 border border-accent/50 rounded-full w-6 h-6`}
               onClick={() => increment(data)}
             >
               <HiPlus size={18} className="text-white" />
@@ -141,7 +141,7 @@ const CartSingle = ({ data, quantityChangeHandler, removeFromCartHandler }) => {
             <h4 className="font-medium text-[15px] text-gray-600">
               ${data.discountPrice} * {value}
             </h4>
-            <h4 className="font-medium text-[17px] pt-1.5 text-red-500 font-roboto">
+            <h4 className="font-medium text-[17px] pt-1.5 text-accent font-roboto">
               US${totalPrice}
             </h4>
           </div>
