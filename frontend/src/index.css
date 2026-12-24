@@ -1,22 +1,58 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap");
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Roboto", "Poppins", sans-serif;
   --font-poppins: "Poppins", sans-serif;
   --font-roboto: "Roboto", sans-serif;
+
+  /* Brand (Primary Blue) */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+
+  /* Accent / Action */
+  --color-accent: #e11d48;
+  --color-accent-hover: #be123c;
+  --color-accent-soft: #ffe4e6;
+
+  /* Surfaces & Borders */
+  --color-surface: #f8fafc;
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-border: #e2e8f0;
+
+  /* Ink (Typography) */
+  --color-ink: #0f172a;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748b;
+
+  /* Semantic Status */
+  --color-success: #16a34a;
+  --color-success-dark: #15803d;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
+  --color-danger-dark: #b91c1c;
+  --color-info: #0369a1;
 }
-body {
-  background: #f6f6f5;
+
+@layer base {
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+  }
 }
-input,
-select {
-  outline: none;
-}
-.greenColor {
-  color: green;
-}
-.redColor {
-  color: red;
+
+/* Tells Tailwind to place these rules into its base layer which lower CSS priority*/
+@layer base {
+  /* Applies the styles globally to every <input> and <select> element */
+  input,
+  select {
+    /* A Tailwind directive that lets you inline utility classes directly inside a custom CSS rule */
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2;
+  }
 }
