@@ -127,7 +127,7 @@ const Header = ({ activePage }) => {
 
         {/* Navbar */}
         <div
-          className={`${active === true ? "shadow-sm fixed top-0 left-0 z-10" : null} transition hidden md:flex items-center justify-between w-full bg-blue-700 h-16`}
+          className={`${active === true ? "shadow-sm fixed top-0 left-0 z-50" : null} transition hidden md:flex items-center justify-between w-full bg-blue-700 h-16`}
         >
           {/* All Categories */}
           <div className="relative h-14 mt-2.5 w-64 ml-5 cursor-pointer">
