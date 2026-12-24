@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 import {
-  footerProductLinks,
+  footerExploreLinks,
   footerSupportLinks,
-  footerShopLinks,
+  footerCategoriesLinks,
 } from "../../../static/data";
 import {
-  AiFillFacebook,
-  AiFillInstagram,
-  AiFillYoutube,
-  AiOutlineTwitter,
+  AiFillGithub,
+  AiFillGoogleSquare,
+  AiFillLinkedin,
+  AiFillProduct,
 } from "react-icons/ai";
 import {
   FaCcVisa,
@@ -38,7 +38,7 @@ function Footer() {
             placeholder="Enter your email..."
             className="text-gray-800 bg-white sm:w-72 w-full sm:mr-5 mr-1 lg:mb-0 mb-4 py-2.5 rounded px-2 focus:outline-none"
           />
-          <button className="bg-green-300 hover:bg-teal-500 duration-300 px-5 py-2.5 rounded-md text-white md:w-auto w-full">
+          <button className="bg-green-700 hover:bg-greem-800 duration-300 px-5 py-2.5 rounded-md text-white md:w-auto w-full">
             Submit
           </button>
         </div>
@@ -55,38 +55,12 @@ function Footer() {
           <p className="mt-4 text-sm">
             Embrace Your E-commerce Journey with MultiMart!
           </p>
-          <div className="flex mt-3.5 gap-3">
-            <a
-              target="_blank"
-              href="https://www.facebook.com"
-              rel="noopener noreferrer"
-            >
-              <AiFillFacebook size={25} className="cursor-pointer" />
-            </a>
-            <a target="_blank" href="https://x.com" rel="noopener noreferrer">
-              <AiOutlineTwitter size={25} className="cursor-pointer" />
-            </a>
-            <a
-              target="_blank"
-              href="https://www.instagram.com"
-              rel="noopener noreferrer"
-            >
-              <AiFillInstagram size={25} className="cursor-pointer" />
-            </a>
-            <a
-              target="_blank"
-              href="https://www.youtube.com"
-              rel="noopener noreferrer"
-            >
-              <AiFillYoutube size={25} className="cursor-pointer" />
-            </a>
-          </div>
         </ul>
 
-        {/* Company section */}
+        {/* Explore section */}
         <ul className="flex flex-col mt-6 sm:items-start items-center">
-          <h1 className="mb-1 font-semibold">Company</h1>
-          {footerProductLinks.map((link) => (
+          <h1 className="mb-1 font-semibold">Explore</h1>
+          {footerExploreLinks.map((link) => (
             <li key={link.name}>
               <Link
                 to={link.link}
@@ -99,8 +73,8 @@ function Footer() {
         </ul>
 
         <ul className="flex flex-col mt-6 sm:items-start items-center">
-          <h1 className="mb-1 font-semibold">Shop</h1>
-          {footerShopLinks.map((link) => (
+          <h1 className="mb-1 font-semibold">Categories</h1>
+          {footerCategoriesLinks.map((link) => (
             <li key={link.name}>
               <Link
                 to={link.link}
@@ -128,7 +102,38 @@ function Footer() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 text-center pt-2 text-gray-400 text-sm pb-8 justify-items-center items-center">
-        <span className="flex">
+        <div className="order-1 flex mt-3.5 gap-3">
+          <a
+            target="_blank"
+            href="https://github.com/fastwithkamran"
+            rel="noopener noreferrer"
+          >
+            <AiFillGithub size={25} className="cursor-pointer" />
+          </a>
+          <a
+            target="_blank"
+            href="https://www.linkedin.com/in/fastwithkamran"
+            rel="noopener noreferrer"
+          >
+            <AiFillLinkedin size={25} className="cursor-pointer" />
+          </a>
+          <a
+            target="_blank"
+            href="https://www.google.com/search?q=fastwithkamran"
+            rel="noopener noreferrer"
+          >
+            <AiFillGoogleSquare size={25} className="cursor-pointer" />
+          </a>
+          <a
+            target="_blank"
+            href="https://multi-mart-fastwithkamran.vercel.app"
+            rel="noopener noreferrer"
+          >
+            <AiFillProduct size={25} className="cursor-pointer" />
+          </a>
+        </div>
+
+        <span className="order-3 md:order-2 flex">
           © 2026
           <a
             target="_blank"
@@ -139,10 +144,11 @@ function Footer() {
             fastwithkamran
           </a>
         </span>
-        <span className="text-blue-300 font-semibold cursor-pointer">
-          Terms | Privacy Policy
-        </span>
-        <div className="flex gap-3 items-center" aria-label="payment cards">
+
+        <div
+          className="order-2 md:order-3 flex gap-3 items-center"
+          aria-label="payment cards"
+        >
           <FaCcVisa size={32} title="Visa" />
           <FaCcMastercard size={32} title="MasterCard" />
           <FaCcStripe size={32} title="Stripe" />

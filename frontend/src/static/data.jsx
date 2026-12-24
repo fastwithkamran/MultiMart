@@ -259,58 +259,47 @@ export const categoriesData = [
   },
 ];
 
-export const footerProductLinks = [
+export const footerExploreLinks = [
   {
-    name: "About us",
-    link: "/about",
+    name: "All products",
+    link: "/products",
   },
   {
-    name: "Careers",
-    link: "/carrers",
-  },
-  {
-    name: "Store Locations",
-  },
-  {
-    name: "Our Blog",
-  },
-  {
-    name: "Reviews",
-  },
-];
-
-export const footerShopLinks = [
-  {
-    name: "Game & Video",
-  },
-  {
-    name: "Phone &Tablets",
-  },
-  {
-    name: "Computers & Laptop",
-  },
-  {
-    name: "Sport Watches",
+    name: "Best selling",
+    link: "/best-selling",
   },
   {
     name: "Events",
+    link: "/events",
+  },
+];
+
+export const footerCategoriesLinks = [
+  {
+    name: "Computers and laptops",
+    link: "/products?category=Computers and Laptops",
+  },
+  {
+    name: "Cosmetics and body care",
+    link: "/products?category=Cosmetics and body care",
+  },
+  {
+    name: "Accessories",
+    link: "/products?category=Accesories",
   },
 ];
 
 export const footerSupportLinks = [
   {
     name: "FAQ",
+    link: "/faq",
   },
   {
-    name: "Reviews",
+    name: "Sell on Multi Mart",
+    link: "/shop-create",
   },
   {
-    name: "Contact Us",
-  },
-  {
-    name: "Shipping",
-  },
-  {
-    name: "Live chat",
+    name: "Seller login",
+    link: "/shop-login",
   },
 ];
