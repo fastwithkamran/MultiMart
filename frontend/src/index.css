@@ -7,35 +7,44 @@
   --font-poppins: "Poppins", sans-serif;
   --font-roboto: "Roboto", sans-serif;
 
-  /* Brand (Primary Blue) */
-  --color-brand-50: #eff6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-500: #3b82f6;
-  --color-brand-600: #2563eb;
-  --color-brand-700: #1d4ed8;
-  --color-brand-800: #1e40af;
+  /* Brand (Deep Forest) */
+  --color-brand-50: #edf3f1;
+  --color-brand-100: #dce8e4;
+  --color-brand-500: #2d4f46;
+  --color-brand-600: #1f3a34;
+  --color-brand-700: #1f3a34;
+  --color-brand-800: #142622;
+
+  /* Remap legacy utility colors used by the existing components */
+  --color-blue-50: #edf3f1;
+  --color-blue-100: #dce8e4;
+  --color-blue-300: #d97706;
+  --color-blue-500: #d97706;
+  --color-blue-600: #1f3a34;
+  --color-blue-700: #1f3a34;
+  --color-blue-800: #142622;
 
   /* Accent / Action */
-  --color-accent: #e11d48;
-  --color-accent-hover: #be123c;
-  --color-accent-soft: #ffe4e6;
+  --color-accent: #1f3a34;
+  --color-accent-hover: #142622;
+  --color-accent-soft: #edf3f1;
 
   /* Surfaces & Borders */
-  --color-surface: #f8fafc;
+  --color-surface: #f4f5f6;
   --color-surface-elevated: #ffffff;
-  --color-surface-muted: #f1f5f9;
-  --color-border: #e2e8f0;
+  --color-surface-muted: #f3f1ec;
+  --color-border: #e2e5e9;
 
   /* Ink (Typography) */
-  --color-ink: #0f172a;
-  --color-ink-secondary: #334155;
-  --color-ink-muted: #475569;
-  --color-ink-subtle: #64748b;
+  --color-ink: #18181b;
+  --color-ink-secondary: #3f3f46;
+  --color-ink-muted: #52525b;
+  --color-ink-subtle: #71717a;
 
   /* Semantic Status */
   --color-success: #16a34a;
   --color-success-dark: #15803d;
-  --color-warning: #f59e0b;
+  --color-warning: #d97706;
   --color-danger: #dc2626;
   --color-danger-dark: #b91c1c;
   --color-info: #0369a1;
@@ -53,6 +62,6 @@
   input,
   select {
     /* A Tailwind directive that lets you inline utility classes directly inside a custom CSS rule */
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2;
   }
 }
