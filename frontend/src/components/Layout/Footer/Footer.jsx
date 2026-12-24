@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import emailjs from "@emailjs/browser";
 import {
   footerExploreLinks,
   footerSupportLinks,
@@ -16,8 +17,40 @@ import {
   FaCcStripe,
   FaCcPaypal,
 } from "react-icons/fa";
+import { useState } from "react";
+import { toast } from "react-toastify";
+
+const SERVICE_ID = "service_mr4uykg";
+const SUBSCRIBER_TEMPLATE_ID = "template_gfsugyd";
+const PUBLIC_KEY = "5WkCRMPT8pzEX5l5y";
 
 function Footer() {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const user_email = email.trim();
+    if (!user_email) return;
+
+    setStatus(true);
+    try {
+      // 1. Send subscriber email to inbox via EmailJS
+      await emailjs.send(
+        SERVICE_ID,
+        SUBSCRIBER_TEMPLATE_ID,
+        { email: user_email },
+        { publicKey: PUBLIC_KEY },
+      );
+
+      setEmail("");
+      toast.success("Subscribed to MultiMart!");
+    } catch (err) {
+      toast.error(err);
+      setStatus(false);
+    }
+  };
+
   return (
     <div className="bg-black text-white">
       {/* Subscribe now section */}
@@ -31,17 +64,23 @@ function Footer() {
           </span>
         </h1>
 
-        <div>
+        <form onSubmit={handleSubmit}>
           <input
-            type="text"
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
             required
             placeholder="Enter your email..."
             className="text-gray-800 bg-white sm:w-72 w-full sm:mr-5 mr-1 lg:mb-0 mb-4 py-2.5 rounded px-2 focus:outline-none"
           />
-          <button className="bg-green-700 hover:bg-greem-800 duration-300 px-5 py-2.5 rounded-md text-white md:w-auto w-full">
+          <button
+            type="submit"
+            disabled={status}
+            className={` ${status ? "bg-gray-700" : "cursor-pointer bg-green-700 hover:bg-red-800"}  duration-300 px-5 py-2.5 rounded-md text-white md:w-auto w-full`}
+          >
             Submit
           </button>
-        </div>
+        </form>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-4 gap-6 sm:px-8 px-5 pt-5 pb-16 justify-items-center">
