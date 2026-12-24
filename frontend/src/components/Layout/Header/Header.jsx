@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "../../../styles/styles.js";
 import { Link } from "react-router";
 import { categoriesData } from "../../../static/data.jsx";
@@ -29,6 +29,7 @@ const Header = ({ activePage }) => {
   const [dropDown, setDropDown] = useState(false);
   const [open, setOpen] = useState(false);
   const [openSearch, setOpenSearch] = useState(false);
+  const searchRef = useRef(null);
   const [openCart, setOpenCart] = useState(false);
   const [openWishList, setOpenWishList] = useState(false);
 
@@ -61,6 +62,20 @@ const Header = ({ activePage }) => {
     setSearchData(filteredProducts);
   };
 
+  // search bar listener
+  useEffect(() => {
+    if (!openSearch) return;
+
+    const handleOutsideClick = (event) => {
+      if (searchRef.current && !searchRef.current.contains(event.target)) {
+        setOpenSearch(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleOutsideClick);
+    return () => document.removeEventListener("mousedown", handleOutsideClick);
+  });
+
   return (
     <>
       {/* Large Screen Header */}
@@ -76,15 +91,13 @@ const Header = ({ activePage }) => {
             </Link>
           </div>
           {/* Search Box */}
-          <div
-            className="w-[50%] relative"
-            onClick={() => setOpenSearch(!openSearch)}
-          >
+          <div className="w-[50%] relative" ref={searchRef}>
             <input
               type="text"
               placeholder="Search Product"
               value={searchTerm}
               onChange={handleSearchChange}
+              onClick={() => setOpenSearch(!openSearch)}
               className="h-10 w-full px-2 border-blue-600 border-2 rounded-md"
             />
             <AiOutlineSearch
