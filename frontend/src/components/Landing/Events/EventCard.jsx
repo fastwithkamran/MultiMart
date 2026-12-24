@@ -38,7 +38,7 @@ function EventCard({ active, data }) {
             <p className="whitespace-pre-line">{data?.description}</p>
             <div className="flex py-2 justify-between">
               <div className="flex">
-                <h5 className="font-medium text-[18px] text-orange-600 pr-3 line-through">
+                <h5 className="font-medium text-[18px] text-gray-500 pr-3 line-through">
                   {data?.originalPrice}$
                 </h5>
                 <h5 className="font-bold text-[20px] text-slate-600 font-Roboto">

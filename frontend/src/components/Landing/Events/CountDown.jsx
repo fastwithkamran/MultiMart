@@ -33,7 +33,7 @@ function CountDown({ data }) {
     return (
       <span
         key={interval}
-        className="text-base sm:text-[25px] text-blue-400 mr-3"
+        className="text-base sm:text-[25px] text-blue-700 mr-3"
       >
         {timeLeft[interval]} {interval}
       </span>

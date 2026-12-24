@@ -84,7 +84,7 @@ const ProductCard = ({ data }) => {
           </div>
 
           {/* total sells */}
-          <span className="font-normal text-[17px] text-green-400">
+          <span className="font-normal text-[17px] text-green-700">
             {data.sold_out} sold
           </span>
         </div>
