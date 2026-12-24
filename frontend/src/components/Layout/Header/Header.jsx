@@ -34,6 +34,15 @@ const Header = ({ activePage }) => {
 
   const { wishlist } = useSelector((state) => state.wishlist);
 
+  // for sticky navbar
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 70) {
+        setActive(true);
+      } else setActive(false);
+    });
+  }, []);
+
   useEffect(() => {
     const fetchProducts = () => {
       const data = allProducts?.map((product) => product).slice(0, 5);
@@ -53,12 +62,6 @@ const Header = ({ activePage }) => {
 
     setSearchData(filteredProducts);
   };
-
-  window.addEventListener("scroll", () => {
-    if (window.scrollY > 70) {
-      setActive(true);
-    } else setActive(false);
-  });
 
   return (
     <>
