@@ -36,11 +36,9 @@ const Header = ({ activePage }) => {
 
   // for sticky navbar
   useEffect(() => {
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 70) {
-        setActive(true);
-      } else setActive(false);
-    });
+    const onScroll = () => setActive(window.scrollY > 70);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   useEffect(() => {
@@ -116,7 +114,7 @@ const Header = ({ activePage }) => {
 
           {/* Seller Button */}
           <div className={`${styles.button}`}>
-            <Link to={"/shop-create"}>
+            <Link to={isSeller ? "/dashboard" : "/shop-create"}>
               <h1 className="text-amber-50 flex items-center p-3">
                 {isSeller ? "Go Dashboard" : "Become Seller"}
                 <IoIosArrowForward className="ml-1" />
