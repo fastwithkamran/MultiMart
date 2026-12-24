@@ -94,7 +94,7 @@ const Header = ({ activePage }) => {
               className="absolute right-2 top-1.5 cursor-pointer"
             />
             {openSearch && searchData.length !== 0 ? (
-              <div className="absolute h-min bg-slate-50 shadow-sm-2 z-9 p-4">
+              <div className="absolute h-min bg-slate-50 shadow-sm-2 z-50 p-4">
                 {searchData &&
                   searchData.map((product, index) => {
                     return (
