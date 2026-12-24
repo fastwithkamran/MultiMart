@@ -29,7 +29,7 @@ function EventCard({ active, data }) {
             <img
               src={data?.images[0].url}
               alt="productImage"
-              className="w-100 h-100 object-contain"
+              className="w-100 h-100 object-contain rounded-3xl"
             />
           </div>
 
